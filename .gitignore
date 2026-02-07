@@ -1,0 +1,12 @@
+# Abaikan folder konfigurasi VS Code (yang isinya password SFTP)
+.vscode/
+
+# Abaikan file sistem Mac
+.DS_Store
+
+# Abaikan konfigurasi database asli (yang isinya password DB)
+config/database.php
+
+# Abaikan folder build (jika nanti pakai framework)
+build/
+vendor/
